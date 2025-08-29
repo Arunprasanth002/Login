@@ -2,7 +2,6 @@ Great 👍 You want an example of a **`.md` file (Markdown file)** that document
 
 Here’s a clean example:
 
-```markdown
 # 🔐 Login Page Project
 
 This is a simple **Login Page** built using **HTML, CSS, and JavaScript**.  
@@ -122,7 +121,6 @@ function login() {
   errorMsg.style.color = "green";
   errorMsg.textContent = "Login successful!";
 }
-```
 
 ---
 
